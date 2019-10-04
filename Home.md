@@ -1,3 +1,6 @@
-Welcome to the umi-locale-doctor wiki!
+You might find that some:
 
-- [Background](https://github.com/leftstick/umi-locale-doctor/wiki/Background)
+- dead definitions in `locales/[language-code].{js,ts}`
+- unresolved key references in source code
+
+nothing more, this is why you here
