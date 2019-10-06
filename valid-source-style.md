@@ -13,7 +13,7 @@ export default () => {
 }
 ```
 
-**Expression usage**
+**API usage**
 
 ```typescript
 export default () => {
